@@ -8,7 +8,7 @@ Disciplina	Linguagem de Banco de Dados
 Curso	Superior de Tecnologia em Análise e Desenvolvimento de Sistemas
 Instituição	Faculdade de Tecnologia Senac São José dos Pinhais
 Professor	Lucas Misael
-Integrantes	Sirlei Branco Lima
+Integrante:	Sirlei Pereira Branco Moreira de Lima
 SGBD	MySQL 8.0+
 Banco de dados	agropecuaria_db
 Data de entrega	24/11/2025
